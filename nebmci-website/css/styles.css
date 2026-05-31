@@ -13,23 +13,23 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 
 /* 2. CSS Custom Properties */
 :root {
-  --color-primary:      #1B3A2D;
-  --color-primary-dark: #0F2A20;
-  --color-accent:       #c8e632;
-  --color-accent-dark:  #a3bd1e;
+  --color-primary:      #357a78;
+  --color-primary-dark: #2a615f;
+  --color-accent:       #4ecdc4;
+  --color-accent-dark:  #38b2a8;
   --color-secondary:    #D4A23A;
 
   --color-text:         #f0efe8;
-  --color-text-muted:   #8a9a90;
+  --color-text-muted:   #8a9e9d;
   --color-text-dark:    #1a1a1a;
 
-  --color-bg:           #0a0f0d;
-  --color-bg-alt:       #111816;
-  --color-bg-card:      #161f1b;
-  --color-bg-light:     #f5f1eb;
-  --color-bg-light-alt: #e8f0e4;
+  --color-bg:           #0a1211;
+  --color-bg-alt:       #0f1a18;
+  --color-bg-card:      #142220;
+  --color-bg-light:     #f5f3ef;
+  --color-bg-light-alt: #e4efed;
 
-  --color-border:       rgba(200, 230, 50, 0.12);
+  --color-border:       rgba(78, 205, 196, 0.15);
   --color-border-light: rgba(255, 255, 255, 0.08);
 
   --font-display: 'Playfair Display', Georgia, serif;
@@ -189,7 +189,7 @@ body {
   transform: translateX(-50%);
   width: 44px;
   height: 44px;
-  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'><path d='M4 40 L16 18 L22 28 L30 12 L44 40 Z' fill='none' stroke='%23c8e632' stroke-width='2' stroke-linejoin='round'/><circle cx='32' cy='10' r='2' fill='%23c8e632'/></svg>") center/contain no-repeat;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'><path d='M4 40 L16 18 L22 28 L30 12 L44 40 Z' fill='none' stroke='%234ecdc4' stroke-width='2' stroke-linejoin='round'/><circle cx='32' cy='10' r='2' fill='%234ecdc4'/></svg>") center/contain no-repeat;
   opacity: 0.4;
 }
 .placeholder-label { position: relative; z-index: 2; }
